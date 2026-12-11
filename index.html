@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8dce9">
+  <meta name="description" content="A little birthday surprise for Rajnandini, made with friendship, memories and a little chaos.">
+  <title>Rajnandini — A Little Birthday Surprise ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="sparkle-layer" id="sparkleLayer" aria-hidden="true"></div>
+
+  <div class="countdown-screen" id="countdownScreen">
+    <div class="countdown-card">
+      <span class="eyebrow">A VERY IMPORTANT ANNOUNCEMENT</span>
+      <div class="countdown-bow">୨୧</div>
+      <h1>Something lovely<br><em>is about to happen.</em></h1>
+      <p class="countdown-intro">A tiny surprise for someone who is anything but ordinary.</p>
+      <div class="countdown-number" id="countdownNumber">3</div>
+      <p class="countdown-caption" id="countdownCaption">Get ready, Rajnandini…</p>
+      <button class="primary-button" id="beginButton">Begin the surprise <span>♡</span></button>
+      <p class="tiny-note">Sound begins after the countdown. Make sure your volume is on.</p>
+    </div>
+  </div>
+
+  <audio id="birthdayMusic" preload="auto" loop>
+    <source src="assets/music.mp3" type="audio/mpeg">
+  </audio>
+
+  <header class="topbar">
+    <a class="brand" href="#home">R <span>♡</span></a>
+    <button class="music-toggle" id="musicToggle" aria-label="Pause or play music" hidden>♫ <span>Music on</span></button>
+  </header>
+
+  <main id="mainContent" class="locked">
+    <section class="hero section" id="home">
+      <div class="hero-sticker sticker-one">♡</div>
+      <div class="hero-sticker sticker-two">✦</div>
+      <p class="eyebrow reveal">A LITTLE SOMETHING, MADE JUST FOR YOU</p>
+      <h1 class="hero-title reveal">Happy Birthday,<br><span>Rajnandini</span><i> ✨</i></h1>
+      <p class="hero-copy reveal">Three years, countless memories, and an unreasonable number of arguments.<br>Wouldn't have it any other way. ♡</p>
+      <a class="primary-button reveal" href="#letter">Your surprise starts here <span>↓</span></a>
+      <div class="scroll-hint">SCROLL A LITTLE <span>↓</span></div>
+    </section>
+
+    <section class="section letter-section" id="letter">
+      <div class="section-heading reveal">
+        <span class="eyebrow">OPEN WHEN YOU'RE READY</span>
+        <h2>A little letter,<br><em>just for you.</em></h2>
+      </div>
+      <div class="letter-wrap reveal">
+        <button class="envelope" id="envelope" aria-label="Open your birthday letter">
+          <span class="envelope-heart">♡</span>
+          <span class="envelope-label">For Rajnandini</span>
+          <span class="envelope-hint">tap to open</span>
+        </button>
+        <article class="letter-paper" id="letterPaper" hidden>
+          <p class="letter-date">A NOTE FOR YOUR DAY ♡</p>
+          <h3>Dear Rajnandini,</h3>
+          <p>Some people make ordinary days a little more memorable just by being themselves. You're one of those people.</p>
+          <p>From the Class 11 beginning to all the conversations, laughs and legendary arguments since then, I'm genuinely glad our paths crossed. You have a bold personality, a mind of your own, and a way of making sure your point is heard — especially when you're convinced you're right. 😂</p>
+          <p>I hope this new year brings you the happiness, confidence, adventures and success you deserve. Keep being wonderfully, unapologetically you.</p>
+          <p class="letter-signoff">Happy birthday, you menace. ♡</p>
+          <button class="text-button" id="closeLetter">Fold the letter ↑</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="section memories-section" id="memories">
+      <div class="section-heading reveal">
+        <span class="eyebrow">17 JANUARY 2026</span>
+        <h2>One day.<br><em>Forever a memory.</em></h2>
+        <p>Five little snapshots from our school farewell. The farewell was a day, not the end of the story. ♡</p>
+      </div>
+      <div class="polaroid-grid">
+        <figure class="polaroid reveal"><button class="photo-button" data-photo="1"><img src="assets/photo1.jpg" alt="Farewell memory 1" onerror="this.parentElement.classList.add('photo-placeholder')"><span class="photo-fallback">Your photo goes here ♡</span></button><figcaption>One for the memory book.</figcaption></figure>
+        <figure class="polaroid reveal"><button class="photo-button" data-photo="2"><img src="assets/photo2.jpg" alt="Farewell memory 2" onerror="this.parentElement.classList.add('photo-placeholder')"><span class="photo-fallback">Your photo goes here ♡</span></button><figcaption>A day worth keeping.</figcaption></figure>
+        <figure class="polaroid reveal"><button class="photo-button" data-photo="3"><img src="assets/photo3.jpg" alt="Farewell memory 3" onerror="this.parentElement.classList.add('photo-placeholder')"><span class="photo-fallback">Your photo goes here ♡</span></button><figcaption>Proof we clean up nicely.</figcaption></figure>
+        <figure class="polaroid reveal"><button class="photo-button" data-photo="4"><img src="assets/photo4.jpg" alt="Farewell memory 4" onerror="this.parentElement.classList.add('photo-placeholder')"><span class="photo-fallback">Your photo goes here ♡</span></button><figcaption>A little piece of that day.</figcaption></figure>
+        <figure class="polaroid reveal"><button class="photo-button" data-photo="5"><img src="assets/photo5.jpg" alt="Farewell memory 5" onerror="this.parentElement.classList.add('photo-placeholder')"><span class="photo-fallback">Your photo goes here ♡</span></button><figcaption>And the story goes on…</figcaption></figure>
+      </div>
+      <p class="memory-note reveal">School gave us the first chapter. I'm glad the story continued outside its walls. ♡</p>
+    </section>
+
+    <section class="section timeline-section">
+      <div class="section-heading reveal">
+        <span class="eyebrow">A QUICK LOOK BACK</span>
+        <h2>Three years of<br><em>being us.</em></h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal"><span class="timeline-dot">01</span><div><small>THE BEGINNING</small><h3>Class 11</h3><p>Where this whole friendship quietly started.</p></div></div>
+        <div class="timeline-item reveal"><span class="timeline-dot">02</span><div><small>THE LEGEND CONTINUES</small><h3>Countless arguments</h3><p>Somehow, you keep winning. Suspicious, honestly.</p></div></div>
+        <div class="timeline-item reveal"><span class="timeline-dot">03</span><div><small>17 JANUARY 2026</small><h3>The school farewell</h3><p>One special day, five photos, and a memory worth keeping.</p></div></div>
+        <div class="timeline-item reveal"><span class="timeline-dot">04</span><div><small>RIGHT NOW</small><h3>Still in the story</h3><p>New chapters, new memories, same unstoppable you.</p></div></div>
+      </div>
+    </section>
+
+    <section class="section rivalry-section" id="rivalry">
+      <div class="section-heading reveal">
+        <span class="eyebrow">THE CLASSIC DEBATE</span>
+        <h2>The great<br><em>Hindi vs Computer war.</em> ⚔️</h2>
+        <p>Some friendships are built on trust. Ours was also built on defending our respective subjects. 😭</p>
+      </div>
+      <div class="rivalry-card reveal">
+        <div class="rivalry-teams">
+          <button class="team-card hindi-team" id="hindiTeam">
+            <span class="team-symbol">अ</span>
+            <strong>TEAM HINDI</strong>
+            <small>Words have power. 📚</small>
+            <span class="team-choose">Defend Hindi</span>
+          </button>
+          <div class="versus">VS</div>
+          <button class="team-card computer-team" id="computerTeam">
+            <span class="team-symbol">&lt;/&gt;</span>
+            <strong>TEAM COMPUTER</strong>
+            <small>Code has power. 💻</small>
+            <span class="team-choose">Defend Computer</span>
+          </button>
+        </div>
+        <p class="rivalry-prompt">Choose your side. We both know you're not changing your mind. 😂</p>
+        <p class="rivalry-response" id="rivalryResponse" aria-live="polite">The debate is officially open…</p>
+        <div class="rivalry-score">
+          <span>Hindi: <b id="hindiScore">0</b></span>
+          <span class="score-divider">♡</span>
+          <span>Computer: <b id="computerScore">0</b></span>
+        </div>
+        <button class="rivalry-reset" id="rivalryReset">Restart the debate ↻</button>
+      </div>
+      <div class="peace-note reveal">
+        <span>🕊️</span>
+        <p><strong>Official final verdict:</strong> Hindi and Computer may never agree… but their defenders somehow became good friends. Friendship wins. Arguments continue. 😂♡</p>
+      </div>
+    </section>
+
+    <section class="section chaos-section" id="chaos">
+      <div class="section-heading reveal">
+        <span class="eyebrow">A VERY SCIENTIFIC TEST</span>
+        <h2>How well do you<br><em>know yourself?</em> 😂</h2>
+        <p>There are no wrong answers. Somehow, you will still be right.</p>
+      </div>
+      <div class="quiz-card reveal">
+        <span class="quiz-count" id="quizCount">QUESTION 1 / 3</span>
+        <h3 id="quizQuestion">Who usually wins our arguments?</h3>
+        <div class="quiz-options" id="quizOptions">
+          <button class="quiz-option">Me, obviously</button>
+          <button class="quiz-option">Rajnandini. Unfortunately. 😂</button>
+          <button class="quiz-option">The person who talks louder</button>
+        </div>
+        <p class="quiz-result" id="quizResult" aria-live="polite"></p>
+        <button class="text-button" id="nextQuestion" hidden>Next question →</button>
+      </div>
+      <div class="impossible-card reveal">
+        <p>One tiny question…</p>
+        <h3>Do you admit I'm right sometimes?</h3>
+        <div class="impossible-actions">
+          <button class="soft-button" id="yesButton">Yes, occasionally</button>
+          <button class="soft-button runaway" id="noButton">Absolutely not</button>
+        </div>
+        <p id="runawayMessage" class="runaway-message" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="section compliment-section">
+      <div class="section-heading reveal">
+        <span class="eyebrow">A REMINDER, IN CASE YOU FORGET</span>
+        <h2>Things that make<br><em>you, you.</em></h2>
+      </div>
+      <div class="compliment-card reveal">
+        <div class="compliment-sparkle">✧</div>
+        <p id="complimentText">Your confidence enters the room before you do. 👑</p>
+        <button class="primary-button" id="complimentButton">Another one, please ♡</button>
+      </div>
+    </section>
+
+    <section class="section cake-section" id="finale">
+      <div class="section-heading reveal">
+        <span class="eyebrow">THE MOST IMPORTANT PART</span>
+        <h2>Make a wish,<br><em>birthday girl.</em></h2>
+        <p>Tap the cake to blow out the candles. Your wish is safe with us.</p>
+      </div>
+      <button class="cake-button reveal" id="cakeButton" aria-label="Blow out the birthday candles">
+        <span class="candle candle-one"><i></i></span><span class="candle candle-two"><i></i></span><span class="candle candle-three"><i></i></span>
+        <span class="cake-top"></span><span class="cake-body"><span class="icing">♡　♡　♡</span></span><span class="cake-plate"></span>
+      </button>
+      <p id="cakeMessage" class="cake-message">Tap the cake when you're ready! 🎂</p>
+      <div class="final-note reveal">
+        <span class="eyebrow">A FEW WORDS BEFORE YOU GO</span>
+        <h2>Keep shining,<br><em>Rajnandini.</em></h2>
+        <p>Your boldness, your determination, your wonderful grades, your charm, and that unmistakable confidence — they're all parts of what makes you special. I hope you never feel the need to make yourself smaller to fit anywhere. Keep aiming high, laughing loudly, and being exactly who you are.</p>
+        <p class="final-line">Here's to more years, more memories, and many more arguments I'll probably lose. 😂</p>
+        <div class="signature">Made with lots of affection <span>♡</span></div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <button id="easterEgg" class="tiny-heart" aria-label="A secret">♡</button>
+      <p>Made for Rajnandini, with a little chaos and lots of love.</p>
+      <small>Happy Birthday ✨</small>
+      <p id="secretMessage" class="secret-message" aria-live="polite"></p>
+    </footer>
+  </main>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close photo">×</button>
+    <img id="lightboxImage" src="" alt="Farewell memory enlarged">
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
